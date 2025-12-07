@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+transformers>=4.0.0
+torch      
+sentence-transformers
+spacy
+python-multipart
+nltk
+scikit-learn
+pydantic
